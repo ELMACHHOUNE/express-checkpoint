@@ -93,7 +93,7 @@ h1 {
   line-height: 1.05;
   margin: 0 0 1.25rem;
   background: linear-gradient(90deg,#fff,#c7d2fe 60%);
-
+  -webkit-background-clip: text;
   color: transparent;
   letter-spacing: -1px;
 }
@@ -166,53 +166,6 @@ main {
   box-shadow: 0 6px 26px -6px rgba(99,102,241,0.65);
 }
 
-.status-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .85rem 1.25rem;
-  align-items: center;
-  margin: 1.25rem 0 1.4rem;
-}
-
-.status-badge {
-  background: linear-gradient(135deg,#ff7096,#ffb347);
-  color: #111;
-  padding: .45rem .85rem .5rem;
-  font-size: .75rem;
-  font-weight: 700;
-  letter-spacing: .7px;
-  text-transform: uppercase;
-  border-radius: 8px;
-  box-shadow: 0 4px 14px -4px rgba(255,112,150,.55);
-}
-
-.next-open {
-  font-size: .9rem;
-  color: var(--muted);
-}
-
-.schedule-grid {
-  display: grid;
-  grid-template-columns: auto auto;
-  gap: .4rem 2.25rem;
-  font-size: .8rem;
-  padding: .9rem 1.1rem 1rem;
-  border: 1px solid rgba(255,255,255,.08);
-  border-radius: 12px;
-  background: rgba(255,255,255,.04);
-  max-width: 340px;
-  margin: 0 0 1.75rem;
-}
-
-.schedule-grid div {
-  line-height: 1.15rem;
-}
-
-.schedule-grid .off {
-  color: #ff889d;
-  font-weight: 600;
-}
-
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: translateY(0); }
@@ -233,15 +186,5 @@ main {
   }
   .container {
     margin-top: 2.5rem;
-  }
-}
-
-@media (max-width: 520px) {
-  .status-row {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  .schedule-grid {
-    gap: .35rem 1.5rem;
   }
 }

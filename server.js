@@ -51,7 +51,7 @@ function workingHours(req, res, next) {
   });
 }
 
-app.use(workingHours);
+// app.use(workingHours);
 
 app.get("/", (req, res) => {
   res.render("index");
