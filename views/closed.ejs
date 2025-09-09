@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>We Are Closed</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="page-closed">
+    <nav class="site-nav">
+      <a href="/">Home</a>
+      <a href="./services">Services</a>
+      <a href="./contact">Contact</a>
+    </nav>
+    <main class="container">
+      <section class="closed-wrapper">
+        <h1>We are currently closed</h1>
+        <p class="msg">
+          Our working hours are <strong><%= schedule %></strong>.
+        </p>
+        <p class="time">Current time: <code><%= nowString %></code></p>
+        <div class="status-row">
+          <span class="status-badge"
+            ><%= isEarly ? "Opens Later Today" : "Closed" %></span
+          >
+          <span class="next-open"
+            >Next opening: <strong><%= nextOpenString %></strong></span
+          >
+        </div>
+        <div class="schedule-grid">
+          <div>Mon–Fri</div>
+          <div>09:00 – 17:00</div>
+          <div>Sat–Sun</div>
+          <div class="off">Closed</div>
+        </div>
+        <a class="back-link" href="/">Return Home →</a>
+      </section>
+    </main>
+  </body>
+</html>
